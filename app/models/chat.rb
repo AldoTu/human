@@ -1,0 +1,6 @@
+class Chat < ApplicationRecord
+
+  has_many :chat_participants
+  has_many :messages
+
+end
