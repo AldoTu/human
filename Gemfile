@@ -34,7 +34,7 @@ gem "jwt"
 # Use simple_command as an easy way to create services
 gem "simple_command"
 # Gem to use Clerk for authentication
-gem "clerk-sdk-ruby", "~> 4.0", require: "clerk"
+gem "clerk-sdk-ruby", "~> 5.0", require: "clerk"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
